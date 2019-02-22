@@ -1,1 +1,0 @@
-[Next page: Installation >](https://github.com/heloufir/simple-passport/wiki/2.-Installation)
